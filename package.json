@@ -1,8 +1,11 @@
 {
   "name": "prism",
-  "module": "index.ts",
+  "module": "src/index.ts",
   "type": "module",
   "private": true,
+  "bin": {
+    "prism": "./src/index.ts"
+  },
   "scripts": {
     "start": "bun run src/index.ts"
   },
@@ -15,6 +18,8 @@
     "typescript": "^5"
   },
   "dependencies": {
-    "citty": "^0.1.6"
+    "citty": "^0.1.6",
+    "handle-cli-error": "^6.2.0",
+    "sharp": "^0.34.4"
   }
 }

@@ -1,14 +1,6 @@
-import { defineCommand, runMain } from 'citty'
+#! /usr/bin/env bun
 
-const main = defineCommand({
-  meta: {
-    name: 'prism',
-    description: 'A simple image converter CLI',
-    version: '1.0.0',
-  },
-  run() {
-    console.log('prism converter')
-  },
-})
+import { runMain } from 'citty'
+import { main } from './main'
 
 await runMain(main)
